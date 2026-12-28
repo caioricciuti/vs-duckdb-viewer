@@ -34,7 +34,7 @@ code --install-extension caioricciuti.vs-duckdb-viewer
 
 ## Build locally
 
-**Prerequisites:** Node.js 20+, npm
+**Prerequisites:** Node.js 22+, npm
 
 ```bash
 git clone https://github.com/caioricciuti/vs-duckdb-viewer.git
