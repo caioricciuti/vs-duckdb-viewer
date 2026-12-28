@@ -43,6 +43,12 @@ npm install
 npm run build
 ```
 
+## Automated tests
+
+Run `npm test` to exercise the DuckDB provider with temporary databases and
+data files. These tests require native DuckDB bindings for the current platform;
+they do not test the VS Code webview or platform-specific packages.
+
 ## Test in VS Code
 
 1. Open this folder in VS Code

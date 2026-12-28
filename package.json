@@ -69,6 +69,7 @@
   "scripts": {
     "build": "node esbuild.config.js",
     "watch": "node esbuild.config.js --watch",
+    "test": "esbuild src/duckdbProvider.ts --bundle --platform=node --format=cjs --external:@duckdb/node-api --outfile=dist/test/duckdbProvider.js && node --test test/duckdbProvider.test.cjs",
     "package": "npm run build && vsce package",
     "package:darwin-arm64": "npm run build && vsce package --target darwin-arm64",
     "package:darwin-x64": "npm run build && vsce package --target darwin-x64",
