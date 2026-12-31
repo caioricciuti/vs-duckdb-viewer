@@ -34,7 +34,7 @@ code --install-extension caioricciuti.vs-duckdb-viewer
 
 ## Build locally
 
-**Prerequisites:** Node.js 20+, npm
+**Prerequisites:** Node.js 22+, npm
 
 ```bash
 git clone https://github.com/caioricciuti/vs-duckdb-viewer.git
@@ -42,6 +42,12 @@ cd vs-duckdb-viewer
 npm install
 npm run build
 ```
+
+## Automated tests
+
+Run `npm test` to exercise the DuckDB provider with temporary databases and
+data files. These tests require native DuckDB bindings for the current platform;
+they do not test the VS Code webview or platform-specific packages.
 
 ## Test in VS Code
 

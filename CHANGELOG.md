@@ -1,5 +1,24 @@
 # Changelog
 
+## 2.0.1
+
+### Changed
+
+- Upgraded DuckDB Node API from 1.5.1-r.1 to 2.0.1-r.2.
+
+### Added
+
+- Added automated DuckDB provider integration tests.
+
+## 2.0.0 — 2026-04-24
+
+### Added
+
+- **Visual query builder** — select tables and columns, filter, group, sort, and limit results
+- **Charts** — visualize results as bar, line, or scatter charts
+- **Multi-file queries** — attach CSV, Parquet, and JSON files and join them in one session
+- **Snapshot and compare** — compare result sets with row and cell highlighting
+
 ## 1.1.1 — 2026-04-06
 
 ### Fixed

@@ -2,7 +2,7 @@
   "name": "vs-duckdb-viewer",
   "displayName": "DuckDB Viewer",
   "description": "Browse and query DuckDB, Parquet, CSV, and JSON files directly inside VS Code",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "publisher": "caioricciuti",
   "license": "MIT",
   "icon": "images/icon.png",
@@ -69,6 +69,7 @@
   "scripts": {
     "build": "node esbuild.config.js",
     "watch": "node esbuild.config.js --watch",
+    "test": "esbuild src/duckdbProvider.ts --bundle --platform=node --format=cjs --external:@duckdb/node-api --outfile=dist/test/duckdbProvider.js && node --test test/duckdbProvider.test.cjs",
     "package": "npm run build && vsce package",
     "package:darwin-arm64": "npm run build && vsce package --target darwin-arm64",
     "package:darwin-x64": "npm run build && vsce package --target darwin-x64",
@@ -77,7 +78,7 @@
     "vscode:prepublish": "node esbuild.config.js --production"
   },
   "dependencies": {
-    "@duckdb/node-api": "1.5.1-r.1"
+    "@duckdb/node-api": "2.0.1-r.2"
   },
   "devDependencies": {
     "@codemirror/autocomplete": "^6.20.1",
@@ -89,8 +90,13 @@
     "@codemirror/view": "^6.41.0",
     "@types/node": "^25.5.2",
     "@types/vscode": "^1.100.0",
-    "@vscode/vsce": "^3.3.0",
+    "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.25.0",
     "typescript": "^5.8.0"
+  },
+  "overrides": {
+    "@vscode/vsce": {
+      "minimatch": "^11.0.8"
+    }
   }
 }
